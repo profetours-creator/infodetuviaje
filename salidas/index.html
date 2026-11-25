@@ -163,7 +163,7 @@ const L=S.filter(x=>x.hasta>=hoy);
 let fT="todos", fM="todos";
 const nombreMes=k=>{if(k==="abiertas")return"Fechas abiertas";const[y,m]=k.split("-");return MESES[+m]+(y!=="2026"?" "+y:"")};
 const titulo=x=>x.tipo==="aereo"?x.destino:x.destino;
-function waMsg(x){return `Hola ProfeTours, vi en la página la salida a *${x.destino}${x.hotel?" · "+x.hotel:""}* (${x.fechas})${x.precio?" de "+x.precio:""} y quiero más información.`}
+function waMsg(x){return `Hola, vi en la página la salida a *${x.destino}${x.hotel?" · "+x.hotel:""}* (${x.fechas})${x.precio?" de "+x.precio:""} y quiero más información.`}
 function botones(x){
   if(V==="directo") return `<a class="btn wa" href="https://wa.me/${WA}?text=${encodeURIComponent(waMsg(x))}" target="_blank" rel="noopener">${ic.wa}Lo quiero</a><button class="btn line" type="button" data-share="${x.id}">Compartir</button>`;
   return `<a class="btn navy" href="img/${x.id}.jpg" download="${x.fechas} - ${x.titulo_hotel}.jpg">${ic.down}Flyer</a><button class="btn line" type="button" data-share="${x.id}">Compartir</button>`;
